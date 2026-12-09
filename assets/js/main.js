@@ -3,24 +3,23 @@
   var toggle = document.querySelector('.nav-toggle');
   if (toggle) {
     toggle.addEventListener('click', function(){
-      document.body.classList.toggle('nav-open');
-      var open = document.body.classList.contains('nav-open');
+      var open = document.body.classList.toggle('nav-open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     });
     document.querySelectorAll('.nav-main a').forEach(function(a){
       a.addEventListener('click', function(){ document.body.classList.remove('nav-open'); });
     });
   }
 
-  // single orchestrated reveal on load (not per-scroll, kept deliberate)
-  requestAnimationFrame(function(){
-    requestAnimationFrame(function(){ document.body.classList.add('ready'); });
-  });
-
-  // mark current nav link active
-  var path = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+  // mark current section in the primary nav (service pages count as Specializations)
+  var here = location.pathname.replace(/\/index\.html$/, '/');
+  var inServices = /\/services\//.test(here);
   document.querySelectorAll('.nav-main a[href]').forEach(function(a){
-    var href = a.getAttribute('href').replace(/index\.html$/, '').replace(/\/$/, '') || '/';
-    if (href === path || (href !== '/' && path.indexOf(href) === 0)) a.classList.add('is-active');
+    var target = a.pathname.replace(/\/index\.html$/, '/');
+    if (target === here || (inServices && /\/services\.html$/.test(target))) {
+      a.classList.add('is-active');
+      a.setAttribute('aria-current', 'page');
+    }
   });
 })();

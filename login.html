@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Welcome back | MayoMed Global</title>
 <meta name="description" content="Sign in to message your coordinator or review your treatment plan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22><path d=%22M24 4c7.5 7 13 14.3 13 22.4C37 34.6 31.2 41 24 41S11 34.6 11 26.4C11 18.3 16.5 11 24 4Z%22 fill=%22%230E4A49%22/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="assets/css/style.css">
 <meta property="og:title" content="Welcome back | MayoMed Global">
 <meta property="og:description" content="Sign in to message your coordinator or review your treatment plan.">
 <meta property="og:type" content="website">
-
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Schibsted+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
@@ -95,26 +96,33 @@
 </g>
 </defs>
 </svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">
+  <div class="container">
+    <a class="er-line" href="tel:+201505498234"><span class="er-dot" aria-hidden="true"></span>24/7 emergency clinic: +20 150 549 8234</a>
+    <span class="langs">We speak English, Arabic, German and Russian</span>
+  </div>
+</div>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="index.html"><svg viewBox="0 0 48 48" fill="none"><path d="M24 4c7.5 7 13 14.3 13 22.4C37 34.6 31.2 41 24 41S11 34.6 11 26.4C11 18.3 16.5 11 24 4Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 27c2.8 1.6 5.3 1.6 9 0s6.2-1.6 9 0" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>MayoMed Global</a>
+    <a class="brand" href="index.html"><img class="logo" src="assets/img/logo.png" alt="" width="52" height="52"><span>MayoMed<b>Global</b></span></a>
     <nav class="nav-main" aria-label="Primary">
       <a href="index.html">Home</a>
-<a href="services.html">Specializations</a>
-<a href="pricing.html">Pricing</a>
-<a href="about.html">About</a>
-<a href="contact.html">Contact</a>
+      <a href="services.html">Specializations</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-mobile" href="login.html">Sign in</a>
+      <a class="nav-mobile btn btn-primary" href="contact.html">Book a consultation</a>
     </nav>
     <div class="nav-right">
-      <a href="login.html">Sign in</a>
+      <a class="nav-signin" href="login.html">Sign in</a>
       <a class="btn btn-primary" href="contact.html">Book a consultation</a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
-
+<main id="main">
 <section class="section" style="padding-block:clamp(48px,8vw,88px)">
   <div class="container" style="max-width:440px">
     <div class="center" style="margin-bottom:1.6em">
@@ -133,26 +141,26 @@
     </div>
   </div>
 </section>
-
+</main>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div>
-        <div class="footer-brand"><svg viewBox="0 0 48 48" fill="none"><path d="M24 4c7.5 7 13 14.3 13 22.4C37 34.6 31.2 41 24 41S11 34.6 11 26.4C11 18.3 16.5 11 24 4Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 27c2.8 1.6 5.3 1.6 9 0s6.2-1.6 9 0" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>MayoMed Global</div>
-        <p style="color:#8FB3AE;max-width:32ch;font-size:.92rem">Treatment, travel and recovery on the Red Sea coast, coordinated from the first phone call to the flight home.</p>
+      <div class="footer-about">
+        <a class="brand brand-light" href="index.html"><img class="logo" src="assets/img/logo.png" alt="" width="52" height="52"><span>MayoMed<b>Global</b></span></a>
+        <p>Treatment, travel and recovery in Hurghada on the Red Sea, coordinated from your first message to your flight home.</p>
       </div>
       <div>
-        <h4>Specializations</h4>
+        <h2 class="footer-h">Specializations</h2>
         <ul>
           <li><a href="services/plastic-surgery.html">Plastic surgery</a></li>
           <li><a href="services/dental-care.html">Dental care</a></li>
           <li><a href="services/hair-transplant.html">Hair transplant</a></li>
-          <li><a href="services/orthopedic-clinic.html">Orthopedics</a></li>
-          <li><a href="services.html">All specializations</a></li>
+          <li><a href="services/orthopedic-clinic.html">Orthopedic clinic</a></li>
+          <li><a href="services.html">All 23 specializations</a></li>
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <h2 class="footer-h">Company</h2>
         <ul>
           <li><a href="about.html">About us</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -161,17 +169,18 @@
         </ul>
       </div>
       <div>
-        <h4>Get in touch</h4>
+        <h2 class="footer-h">Reach us</h2>
         <ul>
           <li><a href="tel:+201505498234">+20 150 549 8234</a></li>
+          <li><a href="https://wa.me/201505498234">WhatsApp</a></li>
           <li><a href="mailto:info@mayomedglobal.com">info@mayomedglobal.com</a></li>
-          <li>Hurghada, Egypt</li>
+          <li><a href="https://maps.app.goo.gl/h1iL5Bb7a8XXq4r5A">Hurghada, Egypt</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 MayoMed Global. All rights reserved.</span>
-      <span><a href="privacy-policy.html">Privacy policy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms</a></span>
+      <span>&copy; 2026 MayoMed Global</span>
+      <span class="footer-legal"><a href="privacy-policy.html">Privacy policy</a><a href="terms.html">Terms and conditions</a><a href="https://www.facebook.com/plasticsurgeryhurghada">Facebook</a><a href="https://www.youtube.com/@Mayomedglobal">YouTube</a></span>
     </div>
   </div>
 </footer>
